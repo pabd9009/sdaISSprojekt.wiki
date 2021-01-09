@@ -14,7 +14,7 @@ Celem projektu było utworzenie programu, który spełniałby następujące wyma
 * Przetwarzanie pobranych danych po stronie aplikacji
 * Pobrane dane powinny być zapisywane do bazy danych
 
-Technologie, które należałoby wykorzystać w projekcie:
+Technologie, które należało wykorzystać w projekcie:
 * Aplikacja konsolowa
 * JDBC lub Hibernate
 * Klient Http, np. HttpClient, OkHttp
