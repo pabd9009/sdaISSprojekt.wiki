@@ -11,7 +11,7 @@ Celem projektu było utworzenie interfejsu graficznego dla [http://open-notify.o
 * [Patryk Badowiec](https://github.com/pabd9009)
 * Krzysztof Kaczmarczyk ([William Right](https://github.com/WilliamRight))
 
-## 2. Zadania projektu
+## 3. Zadania projektu
 Celem projektu było utworzenie programu, który spełniałby następujące wymagania:
 * Pobieranie danych o ruchu ISS z odpowiedniego serwisu sieciowego
 * Przetwarzanie pobranych danych po stronie aplikacji
@@ -28,10 +28,10 @@ Technologie, które należało wykorzystać w projekcie:
 * (Opcjonalnie) framework do wstrzykiwania zależności, np. Guice
 * (Opcjonalnie) frontend oparty o JavaFX
 
-## 3. Wykonanie.
+## 4. Wykonanie.
 * Projekt napisany został w całości w [IntelliJ](https://www.jetbrains.com/idea/) i Java 14.
 * Obsługa bazy danych [MySQL](https://www.mysql.com/) została zrealizowana w oparciu o framework [hibernate](https://pl.wikipedia.org/wiki/Hibernate) oraz bibliotekę [FasterXML/jackson](https://github.com/FasterXML/jackson).
 * Komunikacja z Open Notify zaimplementowana poprzez [OkHTTP](https://mvnrepository.com/artifact/com.squareup.okhttp3/okhttp).
 
-## 4. Działanie programu.
+## 5. Działanie programu.
 * [Komunikacja z użytkownikiem](https://github.com/pabd9009/sdaISSprojekt/wiki/GUI).
