@@ -34,4 +34,4 @@ Technologie, które należało wykorzystać w projekcie:
 * Komunikacja z Open Notify zaimplementowana poprzez [OkHTTP](https://mvnrepository.com/artifact/com.squareup.okhttp3/okhttp).
 
 ## 4. Działanie programu.
-* GUI.
+* [Komunikacja z użytkownikiem](https://github.com/pabd9009/sdaISSprojekt/wiki/GUI).
