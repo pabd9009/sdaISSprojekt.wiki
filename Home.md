@@ -6,7 +6,10 @@
 Projekt powstał jako ćwiczenie praktyczne w ramach szkolenia SDA "Java od podstaw".
 Celem projektu było utworzenie interfejsu graficznego dla [http://open-notify.org/](http://open-notify.org/) oraz poznanie od strony praktycznej kooperacji kilku (w tym przypadku trzech) osób poprzez Git i Github.
 
-Projekt utworzony w [IntelliJ](https://www.jetbrains.com/idea/), korzystając z [MySQL](https://www.mysql.com/) (w oparciu o [hibernate](https://pl.wikipedia.org/wiki/Hibernate)) oraz [OkHTTP](https://mvnrepository.com/artifact/com.squareup.okhttp3/okhttp).
+## 2. Twórcy:
+* Michał "[senemedar](https://github.com/senemedar)" Pielacha
+* [Patryk Badowiec](https://github.com/pabd9009)
+* Krzysztof Kaczmarczyk ([William Right](https://github.com/WilliamRight))
 
 ## 2. Zadania projektu
 Celem projektu było utworzenie programu, który spełniałby następujące wymagania:
@@ -25,4 +28,7 @@ Technologie, które należało wykorzystać w projekcie:
 * (Opcjonalnie) framework do wstrzykiwania zależności, np. Guice
 * (Opcjonalnie) frontend oparty o JavaFX
 
-
+## 3. Wykonanie.
+* Projekt napisany został w całości w [IntelliJ](https://www.jetbrains.com/idea/) i Java 14.
+* Obsługa bazy danych [MySQL](https://www.mysql.com/) została zrealizowana w oparciu o framework [hibernate](https://pl.wikipedia.org/wiki/Hibernate).
+* Komunikacja z Open Notify zaimplementowana poprzez [OkHTTP](https://mvnrepository.com/artifact/com.squareup.okhttp3/okhttp).
