@@ -1,1 +1,1 @@
-Project by: senemedar, pabd9009, William Right. Wiki written by senemedar.
+--- Twórcy projektu: senemedar, pabd9009, William Right. --- Wiki napisane przez: senemedar ---
