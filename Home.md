@@ -30,5 +30,8 @@ Technologie, które należało wykorzystać w projekcie:
 
 ## 3. Wykonanie.
 * Projekt napisany został w całości w [IntelliJ](https://www.jetbrains.com/idea/) i Java 14.
-* Obsługa bazy danych [MySQL](https://www.mysql.com/) została zrealizowana w oparciu o framework [hibernate](https://pl.wikipedia.org/wiki/Hibernate).
+* Obsługa bazy danych [MySQL](https://www.mysql.com/) została zrealizowana w oparciu o framework [hibernate](https://pl.wikipedia.org/wiki/Hibernate) oraz bibliotekę [FasterXML/jackson](https://github.com/FasterXML/jackson).
 * Komunikacja z Open Notify zaimplementowana poprzez [OkHTTP](https://mvnrepository.com/artifact/com.squareup.okhttp3/okhttp).
+
+## 4. Działanie programu.
+* GUI.
