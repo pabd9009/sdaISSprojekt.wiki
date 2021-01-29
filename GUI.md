@@ -11,7 +11,7 @@ Przede wszystkim, w klasie tej przechowywane są statycznie obiekty typu manadż
 * `ISSPassesManager`,
 * `DatabaseManager`.
 
-O roli tych obiektów w programie możesz przeczytać [tutaj](https://github.com/pabd9009/sdaISSprojekt/wiki).
+O roli tych obiektów w programie możesz przeczytać [tutaj](https://github.com/pabd9009/sdaISSprojekt/wiki/managers).
 
 Oprócz tego, klasa MainWindow została rozszerzona o dwie metody:
 1. `preparePassTimesWindow()` - która ma za zadanie przygotować okno dialogowe "_Czasy przelotów ISS_" używane do pobierania danych przelotów (ale go nie wyświetla), oraz
